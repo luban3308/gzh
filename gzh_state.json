@@ -1409,11 +1409,17 @@
       "url": "https://www.163.com/dy/article/LDCAVQFU0553JMK2.html",
       "pub_time": "2026-12-05 07:38",
       "fetched_at": "2026-12-05T08:01:37.461277"
+    },
+    "https://www.163.com/dy/article/LDF6MI9I0553JMK2.html": {
+      "title": "巴菲特教你最重要的一句话：人这辈子，命很重要",
+      "url": "https://www.163.com/dy/article/LDF6MI9I0553JMK2.html",
+      "pub_time": "2026-12-06 10:26",
+      "fetched_at": "2026-12-06T08:05:01.467384"
     }
   },
   "last_check": {
-    "time": "2026-12-05T08:01:32.896133",
-    "saved": 2,
+    "time": "2026-12-06T08:04:57.676042",
+    "saved": 1,
     "errors": 0
   }
 }

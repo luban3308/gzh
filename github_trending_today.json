@@ -1,82 +1,103 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "repos": [
+    {
+      "name": "Infisical//infisical",
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "lang": "TypeScript",
+      "stars": "32,138",
+      "today": "499 stars today"
+    },
+    {
+      "name": "jundot//omlx",
+      "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "lang": "Python",
+      "stars": "24,550",
+      "today": "81 stars today"
+    },
+    {
+      "name": "unslothai//unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "stars": "81,335",
+      "today": "181 stars today"
+    },
     {
       "name": "mattpocock//skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
-      "stars": "339,782",
-      "today": "694 stars today"
+      "stars": "340,693",
+      "today": "1,125 stars today"
     },
     {
       "name": "bitcoin//bitcoin",
       "desc": "Bitcoin Core integration/staging tree",
       "lang": "C++",
-      "stars": "91,111",
-      "today": "49 stars today"
+      "stars": "91,368",
+      "today": "307 stars today"
     },
     {
-      "name": "thesysdev//openui",
-      "desc": "The Open Standard for Generative UI",
-      "lang": "TypeScript",
-      "stars": "17,436",
-      "today": "231 stars today"
+      "name": "Niko1221//Strata",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "lang": "C++",
+      "stars": "52,310",
+      "today": "804 stars today"
     },
     {
-      "name": "andrewyng//openworker",
-      "desc": "",
-      "lang": "Python",
-      "stars": "20,534",
-      "today": "297 stars today"
-    },
-    {
-      "name": "Universidade-Livre//ciencia-da-computacao",
-      "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "lang": "",
-      "stars": "21,357",
-      "today": "59 stars today"
-    },
-    {
-      "name": "ravindu644//Droidspaces-OSS",
-      "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "lang": "Kotlin",
-      "stars": "3,183",
-      "today": "135 stars today"
-    },
-    {
-      "name": "BitterSecurity//Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "lang": "Python",
-      "stars": "7,318",
-      "today": "28 stars today"
-    },
-    {
-      "name": "Infisical//infisical",
-      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "lang": "TypeScript",
-      "stars": "31,489",
-      "today": "66 stars today"
+      "name": "ggml-org//llama.cpp",
+      "desc": "LLM inference in C/C++",
+      "lang": "C++",
+      "stars": "137,742",
+      "today": "173 stars today"
     },
     {
       "name": "cursor//plugins",
       "desc": "Cursor plugin specification and official plugins",
       "lang": "TypeScript",
-      "stars": "21,727",
-      "today": "279 stars today"
+      "stars": "21,968",
+      "today": "274 stars today"
+    },
+    {
+      "name": "thesysdev//openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars": "18,476",
+      "today": "964 stars today"
+    },
+    {
+      "name": "Alishahryar1//free-claude-code",
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "lang": "Python",
+      "stars": "77,500",
+      "today": "397 stars today"
+    },
+    {
+      "name": "figma//mcp-server-guide",
+      "desc": "A guide on how to use the Figma MCP server",
+      "lang": "Python",
+      "stars": "2,442",
+      "today": "14 stars today"
     },
     {
       "name": "ChromeDevTools//chrome-devtools-mcp",
       "desc": "Chrome DevTools for coding agents",
       "lang": "TypeScript",
-      "stars": "60,701",
-      "today": "158 stars today"
+      "stars": "61,088",
+      "today": "345 stars today"
     },
     {
-      "name": "TauricResearch//TradingAgents",
-      "desc": "TradingAgents: Towards Agentic Finance Research",
+      "name": "VoltAgent//awesome-design-md",
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "lang": "",
+      "stars": "135,126",
+      "today": "1,600 stars today"
+    },
+    {
+      "name": "ArnasDon//wacrm",
+      "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "lang": "TypeScript",
-      "stars": "125,295",
-      "today": "215 stars today"
+      "stars": "3,335",
+      "today": "167 stars today"
     }
   ]
 }

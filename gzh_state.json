@@ -1415,10 +1415,16 @@
       "url": "https://www.163.com/dy/article/LDF6MI9I0553JMK2.html",
       "pub_time": "2026-12-06 10:26",
       "fetched_at": "2026-12-06T08:05:01.467384"
+    },
+    "https://www.163.com/dy/article/LDHFH48L0553JMK2.html": {
+      "title": "非得做蓝领？未必，没价值的工作，照样拿高薪",
+      "url": "https://www.163.com/dy/article/LDHFH48L0553JMK2.html",
+      "pub_time": "2026-12-07 07:39",
+      "fetched_at": "2026-12-07T08:06:36.869807"
     }
   },
   "last_check": {
-    "time": "2026-12-06T08:04:57.676042",
+    "time": "2026-12-07T08:06:33.330244",
     "saved": 1,
     "errors": 0
   }

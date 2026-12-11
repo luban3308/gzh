@@ -1,103 +1,152 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-09",
   "repos": [
     {
-      "name": "Infisical//infisical",
-      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "name": "ChromeDevTools//chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
       "lang": "TypeScript",
-      "stars": "32,138",
-      "today": "499 stars today"
+      "stars": "62,415",
+      "today": "398 stars today"
     },
     {
-      "name": "jundot//omlx",
-      "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "name": "helm//helm",
+      "desc": "The Kubernetes Package Manager",
+      "lang": "Go",
+      "stars": "30,782",
+      "today": "23 stars today"
+    },
+    {
+      "name": "RinDig//icm-architect",
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "lang": "Python",
-      "stars": "24,550",
-      "today": "81 stars today"
+      "stars": "10,225",
+      "today": "1,709 stars today"
     },
     {
-      "name": "unslothai//unsloth",
-      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "lang": "Python",
-      "stars": "81,335",
-      "today": "181 stars today"
-    },
-    {
-      "name": "mattpocock//skills",
-      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "lang": "Shell",
-      "stars": "340,693",
-      "today": "1,125 stars today"
-    },
-    {
-      "name": "bitcoin//bitcoin",
-      "desc": "Bitcoin Core integration/staging tree",
-      "lang": "C++",
-      "stars": "91,368",
-      "today": "307 stars today"
-    },
-    {
-      "name": "Niko1221//Strata",
-      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "lang": "C++",
-      "stars": "52,310",
-      "today": "804 stars today"
-    },
-    {
-      "name": "ggml-org//llama.cpp",
-      "desc": "LLM inference in C/C++",
-      "lang": "C++",
-      "stars": "137,742",
-      "today": "173 stars today"
-    },
-    {
-      "name": "cursor//plugins",
-      "desc": "Cursor plugin specification and official plugins",
+      "name": "ruvnet//ruflo",
+      "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "lang": "TypeScript",
-      "stars": "21,968",
-      "today": "274 stars today"
+      "stars": "83,531",
+      "today": "129 stars today"
+    },
+    {
+      "name": "prettier//prettier",
+      "desc": "Prettier is an opinionated code formatter.",
+      "lang": "JavaScript",
+      "stars": "52,760",
+      "today": "19 stars today"
+    },
+    {
+      "name": "fluxcd//flux2",
+      "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "lang": "Go",
+      "stars": "8,759",
+      "today": "13 stars today"
+    },
+    {
+      "name": "rohitg00//ai-engineering-from-scratch",
+      "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "lang": "Python",
+      "stars": "82,586",
+      "today": "219 stars today"
     },
     {
       "name": "thesysdev//openui",
       "desc": "The Open Standard for Generative UI",
       "lang": "TypeScript",
-      "stars": "18,476",
-      "today": "964 stars today"
+      "stars": "21,765",
+      "today": "1,187 stars today"
     },
     {
-      "name": "Alishahryar1//free-claude-code",
-      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "lang": "Python",
-      "stars": "77,500",
-      "today": "397 stars today"
+      "name": "elastic//elasticsearch",
+      "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+      "lang": "Java",
+      "stars": "79,153",
+      "today": "18 stars today"
     },
     {
-      "name": "figma//mcp-server-guide",
-      "desc": "A guide on how to use the Figma MCP server",
+      "name": "nodejs//node",
+      "desc": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "lang": "JavaScript",
+      "stars": "123,777",
+      "today": "45 stars today"
+    },
+    {
+      "name": "magnitudedev//magnitude",
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "lang": "Rust",
+      "stars": "13,643",
+      "today": "1,409 stars today"
+    },
+    {
+      "name": "BitterSecurity//Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
       "lang": "Python",
-      "stars": "2,442",
+      "stars": "9,350",
+      "today": "714 stars today"
+    },
+    {
+      "name": "unslothai//unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "stars": "82,619",
+      "today": "465 stars today"
+    },
+    {
+      "name": "rancher//rancher",
+      "desc": "Complete container management platform",
+      "lang": "Go",
+      "stars": "26,267",
       "today": "14 stars today"
     },
     {
-      "name": "ChromeDevTools//chrome-devtools-mcp",
-      "desc": "Chrome DevTools for coding agents",
-      "lang": "TypeScript",
-      "stars": "61,088",
-      "today": "345 stars today"
+      "name": "goharbor//harbor",
+      "desc": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "lang": "Go",
+      "stars": "30,110",
+      "today": "24 stars today"
     },
     {
-      "name": "VoltAgent//awesome-design-md",
-      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "lang": "",
-      "stars": "135,126",
-      "today": "1,600 stars today"
+      "name": "zeux//meshoptimizer",
+      "desc": "Mesh optimization library that makes meshes smaller and faster to render",
+      "lang": "C++",
+      "stars": "9,366",
+      "today": "27 stars today"
     },
     {
-      "name": "ArnasDon//wacrm",
-      "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "lang": "TypeScript",
-      "stars": "3,335",
-      "today": "167 stars today"
+      "name": "jesdga95//basalt",
+      "desc": "Local inference engine optimized for NVIDIA Blackwell",
+      "lang": "C++",
+      "stars": "4,741",
+      "today": "618 stars today"
+    },
+    {
+      "name": "prometheus//prometheus",
+      "desc": "The Prometheus monitoring system and time series database.",
+      "lang": "Go",
+      "stars": "68,459",
+      "today": "43 stars today"
+    },
+    {
+      "name": "grafana//loki",
+      "desc": "Like Prometheus, but for logs.",
+      "lang": "Go",
+      "stars": "29,582",
+      "today": "29 stars today"
+    },
+    {
+      "name": "jackwener//OpenCLI",
+      "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "lang": "JavaScript",
+      "stars": "32,912",
+      "today": "575 stars today"
+    },
+    {
+      "name": "andrewyng//openworker",
+      "desc": "",
+      "lang": "Python",
+      "stars": "22,307",
+      "today": "247 stars today"
     }
   ]
 }

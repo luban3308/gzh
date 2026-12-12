@@ -1469,11 +1469,23 @@
       "url": "https://www.163.com/dy/article/LDPIK9L00553JMK2.html",
       "pub_time": "2026-12-10 11:23",
       "fetched_at": "2026-12-11T11:05:32.168941"
+    },
+    "https://www.163.com/dy/article/LDUP8TVM0553JMK2.html": {
+      "title": "大学教授照样属于百万漕工衣食所系",
+      "url": "https://www.163.com/dy/article/LDUP8TVM0553JMK2.html",
+      "pub_time": "2026-12-12 11:34",
+      "fetched_at": "2026-12-12T08:08:29.281216"
+    },
+    "https://www.163.com/dy/article/LDUCS6FD0553JMK2.html": {
+      "title": "码农不想被毕业，还能往哪儿撤？",
+      "url": "https://www.163.com/dy/article/LDUCS6FD0553JMK2.html",
+      "pub_time": "2026-12-12 08:00",
+      "fetched_at": "2026-12-12T08:08:30.242138"
     }
   },
   "last_check": {
-    "time": "2026-12-11T11:05:26.166336",
-    "saved": 3,
+    "time": "2026-12-12T08:08:25.483708",
+    "saved": 2,
     "errors": 0
   }
 }

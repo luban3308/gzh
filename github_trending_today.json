@@ -1,89 +1,96 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "repos": [
     {
-      "name": "langbot-app//LangBot",
-      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "lang": "Python",
-      "stars": "22,287",
-      "today": "832 stars today"
-    },
-    {
-      "name": "magnitudedev//magnitude",
-      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "lang": "Rust",
-      "stars": "16,867",
-      "today": "1,741 stars today"
+      "name": "heygen-com//hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "lang": "TypeScript",
+      "stars": "105,082",
+      "today": "1,514 stars today"
     },
     {
       "name": "mksglu//context-mode",
       "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "lang": "JavaScript",
-      "stars": "35,998",
-      "today": "438 stars today"
+      "stars": "40,591",
+      "today": "1,527 stars today"
     },
     {
-      "name": "forcedotcom//sf-skills",
-      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "name": "abhinavxd//libredesk",
+      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "lang": "Go",
+      "stars": "5,154",
+      "today": "768 stars today"
+    },
+    {
+      "name": "horizon-rust//horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "lang": "Rust",
+      "stars": "13,242",
+      "today": "85 stars today"
+    },
+    {
+      "name": "openai//skills",
+      "desc": "Skills Catalog for Codex",
       "lang": "Python",
-      "stars": "1,409",
-      "today": "6 stars today"
+      "stars": "30,012",
+      "today": "95 stars today"
+    },
+    {
+      "name": "Alishahryar1//free-claude-code",
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "lang": "Python",
+      "stars": "80,197",
+      "today": "496 stars today"
+    },
+    {
+      "name": "twobirdsfly//Hentai-Park",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "lang": "TypeScript",
+      "stars": "15,862",
+      "today": "3,377 stars today"
+    },
+    {
+      "name": "AlexsJones//llmfit",
+      "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "lang": "Rust",
+      "stars": "40,905",
+      "today": "547 stars today"
+    },
+    {
+      "name": "KeygraphHQ//shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "lang": "TypeScript",
+      "stars": "54,250",
+      "today": "673 stars today"
     },
     {
       "name": "NousResearch//hermes-agent",
       "desc": "The agent that grows with you",
       "lang": "Python",
-      "stars": "270,410",
-      "today": "384 stars today"
+      "stars": "272,448",
+      "today": "671 stars today"
     },
     {
-      "name": "hindsightai//hindsight",
-      "desc": "Hindsight: Agent Memory That Learns",
-      "lang": "Python",
-      "stars": "69,920",
-      "today": "2,235 stars today"
+      "name": "qbittorrent//qBittorrent",
+      "desc": "qBittorrent BitTorrent client",
+      "lang": "C++",
+      "stars": "42,701",
+      "today": "45 stars today"
     },
     {
-      "name": "XiaomingX//ai-money-maker-handbook",
-      "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "lang": "CSS",
-      "stars": "11,459",
-      "today": "1,184 stars today"
+      "name": "openai//openai-cookbook",
+      "desc": "Examples and guides for using the OpenAI API",
+      "lang": "Jupyter Notebook",
+      "stars": "78,249",
+      "today": "61 stars today"
     },
     {
-      "name": "zed-industries//gpui",
-      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "lang": "Rust",
-      "stars": "4,855",
-      "today": "948 stars today"
-    },
-    {
-      "name": "koala73//worldmonitor",
-      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "lang": "TypeScript",
-      "stars": "92,475",
-      "today": "239 stars today"
-    },
-    {
-      "name": "MiniMax-AI//minimax-code",
-      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "lang": "TypeScript",
-      "stars": "3,119",
-      "today": "201 stars today"
-    },
-    {
-      "name": "elastic//elasticsearch",
-      "desc": "Free and Open Source, Distributed, RESTful Search Engine",
-      "lang": "Java",
-      "stars": "79,464",
-      "today": "238 stars today"
-    },
-    {
-      "name": "PurpleDoubleD//locally-uncensored",
-      "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "lang": "TypeScript",
-      "stars": "7,657",
-      "today": "1,102 stars today"
+      "name": "Genymobile//scrcpy",
+      "desc": "Display and control your Android device",
+      "lang": "C",
+      "stars": "158,008",
+      "today": "174 stars today"
     }
   ]
 }

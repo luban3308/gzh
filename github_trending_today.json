@@ -1,82 +1,96 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "repos": [
-    {
-      "name": "openai//plugins",
-      "desc": "OpenAI Plugins",
-      "lang": "JavaScript",
-      "stars": "11,577",
-      "today": "1,248 stars today"
-    },
     {
       "name": "mattpocock//skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
-      "stars": "351,187",
-      "today": "1,347 stars today"
+      "stars": "352,302",
+      "today": "1,243 stars today"
     },
     {
-      "name": "shanraisshan//claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "lang": "HTML",
-      "stars": "72,835",
-      "today": "1,265 stars today"
+      "name": "Leonxlnx//cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "stars": "4,320",
+      "today": "677 stars today"
+    },
+    {
+      "name": "openai//plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "stars": "12,107",
+      "today": "1,136 stars today"
+    },
+    {
+      "name": "php//php-src",
+      "desc": "The PHP Interpreter",
+      "lang": "C",
+      "stars": "42,007",
+      "today": "24 stars today"
     },
     {
       "name": "google-gemini//gemini-skills",
       "desc": "Skills for the Gemini API, SDK and model/agent interactions",
       "lang": "Python",
-      "stars": "6,184",
-      "today": "265 stars today"
-    },
-    {
-      "name": "danieldaeschle//rusty-teams",
-      "desc": "A fast, native Microsoft Teams chat client.",
-      "lang": "Rust",
-      "stars": "3,134",
-      "today": "670 stars today"
-    },
-    {
-      "name": "gofiber//fiber",
-      "desc": "⚡️ Express inspired web framework written in Go",
-      "lang": "Go",
-      "stars": "41,039",
-      "today": "385 stars today"
+      "stars": "6,692",
+      "today": "718 stars today"
     },
     {
       "name": "commaai//openpilot",
       "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "lang": "Python",
-      "stars": "65,514",
-      "today": "218 stars today"
+      "stars": "65,919",
+      "today": "719 stars today"
     },
     {
-      "name": "aquasecurity//trivy",
-      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "lang": "Go",
-      "stars": "40,903",
-      "today": "369 stars today"
-    },
-    {
-      "name": "Zaneris//passenger",
-      "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "lang": "C#",
-      "stars": "2,221",
-      "today": "386 stars today"
-    },
-    {
-      "name": "BitterSecurity//Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "lang": "Python",
-      "stars": "19,442",
-      "today": "1,419 stars today"
+      "name": "shanraisshan//claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "stars": "73,767",
+      "today": "1,184 stars today"
     },
     {
       "name": "obra//superpowers",
       "desc": "An agentic skills framework & software development methodology that works.",
       "lang": "Shell",
-      "stars": "339,977",
-      "today": "571 stars today"
+      "stars": "340,543",
+      "today": "712 stars today"
+    },
+    {
+      "name": "unitycatalog//unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data & AI",
+      "lang": "Java",
+      "stars": "4,116",
+      "today": "68 stars today"
+    },
+    {
+      "name": "fastrepl//anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "stars": "10,700",
+      "today": "24 stars today"
+    },
+    {
+      "name": "aquasecurity//trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "lang": "Go",
+      "stars": "41,158",
+      "today": "323 stars today"
+    },
+    {
+      "name": "vllm-project//vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "lang": "Python",
+      "stars": "3,530",
+      "today": "22 stars today"
+    },
+    {
+      "name": "NVIDIA//physicsnemo",
+      "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "lang": "Python",
+      "stars": "3,884",
+      "today": "38 stars today"
     }
   ]
 }

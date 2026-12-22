@@ -1583,11 +1583,23 @@
       "url": "https://www.163.com/dy/article/LELTLJCP0553JMK2.html",
       "pub_time": "2026-12-21 11:17",
       "fetched_at": "2026-12-21T08:00:06.308618"
+    },
+    "https://www.163.com/dy/article/LEOGLOFU0553JMK2.html": {
+      "title": "巨变，生产型社会，转向消费型社会",
+      "url": "https://www.163.com/dy/article/LEOGLOFU0553JMK2.html",
+      "pub_time": "2026-12-22 11:23",
+      "fetched_at": "2026-12-22T08:00:05.683102"
+    },
+    "https://www.163.com/dy/article/LEO44CU00553JMK2.html": {
+      "title": "最逗翁婿，400多万内幕交易赚9万，被罚200多万，喜提踩缝纫机",
+      "url": "https://www.163.com/dy/article/LEO44CU00553JMK2.html",
+      "pub_time": "2026-12-22 07:46",
+      "fetched_at": "2026-12-22T08:00:06.514014"
     }
   },
   "last_check": {
-    "time": "2026-12-21T08:00:02.280062",
-    "saved": 1,
+    "time": "2026-12-22T08:00:02.092821",
+    "saved": 2,
     "errors": 0
   }
 }

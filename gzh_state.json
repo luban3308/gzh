@@ -1595,10 +1595,22 @@
       "url": "https://www.163.com/dy/article/LEO44CU00553JMK2.html",
       "pub_time": "2026-12-22 07:46",
       "fetched_at": "2026-12-22T08:00:06.514014"
+    },
+    "https://www.163.com/dy/article/LER2U4VG0553JMK2.html": {
+      "title": "老谋子想给孩子安排个饭碗，结果连锅都被端走了",
+      "url": "https://www.163.com/dy/article/LER2U4VG0553JMK2.html",
+      "pub_time": "2026-12-23 11:23",
+      "fetched_at": "2026-12-23T08:00:06.408257"
+    },
+    "https://www.163.com/dy/article/LEQMI59F0553JMK2.html": {
+      "title": "大多数人所求，无非有钱，但总在走冤枉路",
+      "url": "https://www.163.com/dy/article/LEQMI59F0553JMK2.html",
+      "pub_time": "2026-12-23 07:46",
+      "fetched_at": "2026-12-23T08:00:07.361197"
     }
   },
   "last_check": {
-    "time": "2026-12-22T08:00:02.092821",
+    "time": "2026-12-23T08:00:02.488772",
     "saved": 2,
     "errors": 0
   }

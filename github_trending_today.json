@@ -1,124 +1,166 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-24",
   "repos": [
     {
-      "name": "sickn33//agentic-awesome-skills",
-      "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "name": "mlflow//mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "lang": "Python",
-      "stars": "53,713",
-      "today": "753 stars today"
+      "stars": "29,790",
+      "today": "14 stars today"
     },
     {
-      "name": "Leonxlnx//cinetic",
-      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "name": "pydantic//pydantic",
+      "desc": "Data validation using Python type hints",
+      "lang": "Python",
+      "stars": "30,301",
+      "today": "34 stars today"
+    },
+    {
+      "name": "apache//kafka",
+      "desc": "Apache Kafka - A distributed event streaming platform",
+      "lang": "Java",
+      "stars": "34,502",
+      "today": "17 stars today"
+    },
+    {
+      "name": "solidjs//solid",
+      "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
       "lang": "TypeScript",
-      "stars": "9,421",
-      "today": "1,926 stars today"
+      "stars": "37,245",
+      "today": "1 star today"
     },
     {
-      "name": "google//GNM",
-      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "lang": "Python",
-      "stars": "7,253",
-      "today": "1,839 stars today"
-    },
-    {
-      "name": "openhackai//OpenHack",
-      "desc": "The #1 Open Source Pentest Harness",
-      "lang": "TypeScript",
-      "stars": "4,372",
-      "today": "1,134 stars today"
-    },
-    {
-      "name": "debpalash//VoiceStudio",
-      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "lang": "Python",
-      "stars": "133,590",
-      "today": "1,640 stars today"
-    },
-    {
-      "name": "fastrepl//anarlog",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "lang": "Rust",
-      "stars": "12,778",
-      "today": "793 stars today"
-    },
-    {
-      "name": "HKUDS//Vibe-Trading",
-      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "lang": "Python",
-      "stars": "41,929",
-      "today": "311 stars today"
-    },
-    {
-      "name": "NVIDIA//garak",
-      "desc": "the LLM vulnerability scanner",
-      "lang": "Python",
-      "stars": "12,102",
-      "today": "678 stars today"
-    },
-    {
-      "name": "scenario-labs//skills",
-      "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-      "lang": "Python",
-      "stars": "5,849",
-      "today": "115 stars today"
-    },
-    {
-      "name": "affaan-m//ECC",
-      "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "name": "sveltejs//svelte",
+      "desc": "web development for the rest of us",
       "lang": "JavaScript",
-      "stars": "326,448",
-      "today": "616 stars today"
+      "stars": "90,283",
+      "today": "24 stars today"
     },
     {
-      "name": "1jehuang//jcode",
-      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "lang": "Rust",
-      "stars": "23,539",
-      "today": "442 stars today"
-    },
-    {
-      "name": "HuskerMinion//techo5",
-      "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "name": "golang//go",
+      "desc": "The Go programming language",
       "lang": "Go",
-      "stars": "1,826",
-      "today": "159 stars today"
+      "stars": "138,446",
+      "today": "45 stars today"
     },
     {
-      "name": "HiveForensics-AI//knolo-core",
-      "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "lang": "JavaScript",
-      "stars": "1,272",
-      "today": "471 stars today"
-    },
-    {
-      "name": "anomalyco//rune",
-      "desc": "Rune: Native UI framework",
-      "lang": "Rust",
-      "stars": "13,690",
-      "today": "221 stars today"
-    },
-    {
-      "name": "deepseek-ai//3FS",
-      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "name": "dmlc//xgboost",
+      "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
       "lang": "C++",
-      "stars": "11,788",
-      "today": "396 stars today"
+      "stars": "29,208",
+      "today": "5 stars today"
     },
     {
-      "name": "ZhuLinsen//daily_stock_analysis",
-      "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "name": "vllm-project//vllm",
+      "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "lang": "Python",
-      "stars": "78,347",
-      "today": "137 stars today"
+      "stars": "99,469",
+      "today": "55 stars today"
     },
     {
-      "name": "MengTo//Skills",
-      "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "lang": "HTML",
-      "stars": "12,693",
-      "today": "505 stars today"
+      "name": "n8n-io//n8n",
+      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "lang": "TypeScript",
+      "stars": "215,250",
+      "today": "139 stars today"
+    },
+    {
+      "name": "electron//electron",
+      "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "lang": "C++",
+      "stars": "124,574",
+      "today": "17 stars today"
+    },
+    {
+      "name": "eslint//eslint",
+      "desc": "Find and fix problems in your JavaScript code.",
+      "lang": "JavaScript",
+      "stars": "27,796",
+      "today": "4 stars today"
+    },
+    {
+      "name": "ruvnet//RuView",
+      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "lang": "Rust",
+      "stars": "110,216",
+      "today": "649 stars today"
+    },
+    {
+      "name": "gohugoio//hugo",
+      "desc": "The world’s fastest framework for building websites.",
+      "lang": "Go",
+      "stars": "90,980",
+      "today": "14 stars today"
+    },
+    {
+      "name": "nextlevelbuilder//ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "lang": "Python",
+      "stars": "168,875",
+      "today": "1,249 stars today"
+    },
+    {
+      "name": "mongodb//mongo",
+      "desc": "The MongoDB Database",
+      "lang": "C++",
+      "stars": "28,820",
+      "today": "7 stars today"
+    },
+    {
+      "name": "keycloak//keycloak",
+      "desc": "Open Source Identity and Access Management For Modern Applications and Services",
+      "lang": "Java",
+      "stars": "38,673",
+      "today": "23 stars today"
+    },
+    {
+      "name": "kalil0321//reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "stars": "8,977",
+      "today": "851 stars today"
+    },
+    {
+      "name": "NVIDIA//NOCA",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "lang": "Python",
+      "stars": "11,463",
+      "today": "2,957 stars today"
+    },
+    {
+      "name": "earendil-works//pi",
+      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "lang": "TypeScript",
+      "stars": "129,086",
+      "today": "526 stars today"
+    },
+    {
+      "name": "appwrite//appwrite",
+      "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "lang": "TypeScript",
+      "stars": "59,297",
+      "today": "34 stars today"
+    },
+    {
+      "name": "alibaba//open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "lang": "Go",
+      "stars": "60,539",
+      "today": "414 stars today"
+    },
+    {
+      "name": "mrdoob//three.js",
+      "desc": "JavaScript 3D Library.",
+      "lang": "JavaScript",
+      "stars": "122,408",
+      "today": "150 stars today"
+    },
+    {
+      "name": "evanw//esbuild",
+      "desc": "An extremely fast bundler for the web",
+      "lang": "Go",
+      "stars": "40,359",
+      "today": "4 stars today"
     }
   ]
 }

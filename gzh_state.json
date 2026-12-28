@@ -1655,10 +1655,22 @@
       "url": "https://www.163.com/dy/article/LF3SFF120553JMK2.html",
       "pub_time": "2026-12-27 00:20",
       "fetched_at": "2026-12-27T08:00:07.567309"
+    },
+    "https://www.163.com/dy/article/LF7VFAO70553JMK2.html": {
+      "title": "孙猴子给它一个弼马温都给高了",
+      "url": "https://www.163.com/dy/article/LF7VFAO70553JMK2.html",
+      "pub_time": "2026-12-28 11:32",
+      "fetched_at": "2026-12-28T08:00:06.232482"
+    },
+    "https://www.163.com/dy/article/LF7IEQ2S0553JMK2.html": {
+      "title": "不把员工当人的公司，也不会在乎客户的安全",
+      "url": "https://www.163.com/dy/article/LF7IEQ2S0553JMK2.html",
+      "pub_time": "2026-12-28 07:46",
+      "fetched_at": "2026-12-28T08:00:07.160810"
     }
   },
   "last_check": {
-    "time": "2026-12-27T08:00:02.269613",
+    "time": "2026-12-28T08:00:02.454072",
     "saved": 2,
     "errors": 0
   }

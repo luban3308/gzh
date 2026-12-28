@@ -1,103 +1,110 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "repos": [
     {
-      "name": "ccch1mneyyy//dsh-Go",
-      "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "lang": "Dart",
-      "stars": "78,384",
-      "today": "2,375 stars today"
-    },
-    {
-      "name": "google-gemini//demolab",
-      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "lang": "JavaScript",
-      "stars": "10,344",
-      "today": "870 stars today"
-    },
-    {
-      "name": "alibaba//open-code-review",
-      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "lang": "Go",
-      "stars": "61,371",
-      "today": "469 stars today"
-    },
-    {
-      "name": "mlflow//mlflow",
-      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "name": "Thysrael//Horizon",
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "lang": "Python",
-      "stars": "30,401",
-      "today": "69 stars today"
-    },
-    {
-      "name": "nextlevelbuilder//ui-ux-pro-max-skill",
-      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "lang": "Python",
-      "stars": "172,048",
-      "today": "1,962 stars today"
-    },
-    {
-      "name": "kalil0321//reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "lang": "Python",
-      "stars": "11,874",
-      "today": "1,504 stars today"
-    },
-    {
-      "name": "Gamer92000//echo-dot-assist",
-      "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "lang": "C",
-      "stars": "3,849",
-      "today": "281 stars today"
-    },
-    {
-      "name": "ccch1mneyyy//dsh-TUI",
-      "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "lang": "TypeScript",
-      "stars": "9,743",
-      "today": "83 stars today"
-    },
-    {
-      "name": "pydantic//monty",
-      "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "lang": "Rust",
-      "stars": "10,310",
-      "today": "294 stars today"
-    },
-    {
-      "name": "armanlife//arman-vpn-client",
-      "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "lang": "Go",
-      "stars": "2,604",
-      "today": "340 stars today"
-    },
-    {
-      "name": "thesysdev//openui",
-      "desc": "The Open Standard for Generative UI",
-      "lang": "TypeScript",
-      "stars": "26,219",
-      "today": "354 stars today"
-    },
-    {
-      "name": "BerriAI//litellm",
-      "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "lang": "Python",
-      "stars": "66,111",
-      "today": "271 stars today"
+      "stars": "19,967",
+      "today": "1,276 stars today"
     },
     {
       "name": "0x0funky//agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "lang": "Python",
-      "stars": "7,556",
-      "today": "142 stars today"
+      "stars": "8,244",
+      "today": "512 stars today"
     },
     {
-      "name": "pingdotgg//t3code",
-      "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "name": "nextlevelbuilder//ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "lang": "Python",
+      "stars": "173,303",
+      "today": "1,299 stars today"
+    },
+    {
+      "name": "google//or-tools",
+      "desc": "Google's Operations Research tools:",
+      "lang": "C++",
+      "stars": "15,479",
+      "today": "207 stars today"
+    },
+    {
+      "name": "kalil0321//reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "stars": "13,260",
+      "today": "1,380 stars today"
+    },
+    {
+      "name": "anthropics//claude-code-action",
+      "desc": "",
       "lang": "TypeScript",
-      "stars": "112,552",
-      "today": "1,281 stars today"
+      "stars": "11,090",
+      "today": "253 stars today"
+    },
+    {
+      "name": "thesysdev//openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars": "26,995",
+      "today": "938 stars today"
+    },
+    {
+      "name": "alibaba//open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "lang": "Go",
+      "stars": "62,000",
+      "today": "433 stars today"
+    },
+    {
+      "name": "google-gemini//demolab",
+      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "lang": "JavaScript",
+      "stars": "10,912",
+      "today": "740 stars today"
+    },
+    {
+      "name": "future-agi//future-agi",
+      "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "lang": "Python",
+      "stars": "6,644",
+      "today": "906 stars today"
+    },
+    {
+      "name": "sergebulaev//linkedin-skills",
+      "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "lang": "Python",
+      "stars": "7,424",
+      "today": "71 stars today"
+    },
+    {
+      "name": "meta//astryx",
+      "desc": "An open source design system that's fully customizable and agent ready",
+      "lang": "TypeScript",
+      "stars": "37,918",
+      "today": "183 stars today"
+    },
+    {
+      "name": "RxinnotRstar//Rxinns-video-museum",
+      "desc": "收录某些奇怪的视频。",
+      "lang": "JavaScript",
+      "stars": "6,466",
+      "today": "930 stars today"
+    },
+    {
+      "name": "opendatalab//MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "lang": "Python",
+      "stars": "86,559",
+      "today": "71 stars today"
+    },
+    {
+      "name": "agegr//pi-web",
+      "desc": "Web UI for the pi coding agent",
+      "lang": "TypeScript",
+      "stars": "9,383",
+      "today": "157 stars today"
     }
   ]
 }

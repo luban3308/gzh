@@ -1667,10 +1667,22 @@
       "url": "https://www.163.com/dy/article/LF7IEQ2S0553JMK2.html",
       "pub_time": "2026-12-28 07:46",
       "fetched_at": "2026-12-28T08:00:07.160810"
+    },
+    "https://www.163.com/dy/article/LFAGOSUH0553JMK2.html": {
+      "title": "老板是不可能让你提前下班的，但提前退休还是有可能的",
+      "url": "https://www.163.com/dy/article/LFAGOSUH0553JMK2.html",
+      "pub_time": "2026-12-29 11:12",
+      "fetched_at": "2026-12-29T08:00:06.337598"
+    },
+    "https://www.163.com/dy/article/LFA5IS1D0553JMK2.html": {
+      "title": "学霸求认可会造霸凌，难道差生就会有意义？",
+      "url": "https://www.163.com/dy/article/LFA5IS1D0553JMK2.html",
+      "pub_time": "2026-12-29 08:04",
+      "fetched_at": "2026-12-29T08:00:07.175277"
     }
   },
   "last_check": {
-    "time": "2026-12-28T08:00:02.454072",
+    "time": "2026-12-29T08:00:02.291156",
     "saved": 2,
     "errors": 0
   }

@@ -1,82 +1,82 @@
 {
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "repos": [
     {
       "name": "0x0funky//agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "lang": "Python",
-      "stars": "13,707",
-      "today": "2,086 stars today"
-    },
-    {
-      "name": "BitterSecurity//Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "lang": "Python",
-      "stars": "30,866",
-      "today": "2,508 stars today"
-    },
-    {
-      "name": "Thysrael//Horizon",
-      "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "lang": "Python",
-      "stars": "24,131",
-      "today": "1,197 stars today"
-    },
-    {
-      "name": "thisnick//agent-wechat",
-      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "lang": "Rust",
-      "stars": "5,479",
-      "today": "1,877 stars today"
-    },
-    {
-      "name": "shinyobjectz//raea",
-      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "lang": "TypeScript",
-      "stars": "8,285",
-      "today": "295 stars today"
-    },
-    {
-      "name": "infiniflow//ragflow",
-      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "lang": "Go",
-      "stars": "96,852",
-      "today": "280 stars today"
-    },
-    {
-      "name": "Panniantong//Agent-Reach",
-      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "lang": "Python",
-      "stars": "130,695",
-      "today": "1,676 stars today"
+      "stars": "16,181",
+      "today": "1,260 stars today"
     },
     {
       "name": "mattpocock//skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
-      "stars": "361,299",
-      "today": "1,134 stars today"
+      "stars": "363,841",
+      "today": "1,489 stars today"
     },
     {
-      "name": "pbakaus//impeccable",
-      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "lang": "Rust",
-      "stars": "133,281",
-      "today": "561 stars today"
+      "name": "KeygraphHQ//shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "lang": "TypeScript",
+      "stars": "56,106",
+      "today": "207 stars today"
     },
     {
-      "name": "HeyPuter//everything",
-      "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "lang": "JavaScript",
-      "stars": "18,081",
-      "today": "692 stars today"
-    },
-    {
-      "name": "NousResearch//hermes-agent",
-      "desc": "The agent that grows with you",
+      "name": "opendatalab//MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "lang": "Python",
-      "stars": "277,715",
-      "today": "390 stars today"
+      "stars": "90,761",
+      "today": "968 stars today"
+    },
+    {
+      "name": "soxoj//maigret",
+      "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "lang": "Python",
+      "stars": "43,129",
+      "today": "152 stars today"
+    },
+    {
+      "name": "firecrawl//firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "lang": "TypeScript",
+      "stars": "227,590",
+      "today": "1,189 stars today"
+    },
+    {
+      "name": "shinyobjectz//raea",
+      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "lang": "TypeScript",
+      "stars": "9,845",
+      "today": "318 stars today"
+    },
+    {
+      "name": "hatchet-dev//hatchet",
+      "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "lang": "Go",
+      "stars": "8,845",
+      "today": "35 stars today"
+    },
+    {
+      "name": "bytedance//deer-flow",
+      "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "lang": "Python",
+      "stars": "88,418",
+      "today": "376 stars today"
+    },
+    {
+      "name": "physicsdolphin//nv-uefi-unlocker",
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "lang": "Rust",
+      "stars": "8,094",
+      "today": "1,774 stars today"
+    },
+    {
+      "name": "OpenBMB//MiniCPM-o",
+      "desc": "See, listen, and speak while thinking and acting.",
+      "lang": "Python",
+      "stars": "28,138",
+      "today": "213 stars today"
     }
   ]
 }
